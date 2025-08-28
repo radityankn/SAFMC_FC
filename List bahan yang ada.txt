@@ -1,0 +1,13 @@
+List bahan yang ada
+
+- Drone -> 3 (kurang 7)
+- Orange Pi -> 2 (kurang 3)
+- Flight Controller -> 0 (butuh 10)
+- UWB -> 0 (butuh 15)
+- Remote controller -> 1 (butuh 1)
+- Laptop/komputer -> 1 
+- Kamera -> tergantung konfigurasi drone (maksimal 10)
+
+solusi : 
+- Masing masing punya drone 1 + orange pi 1 + sensor ToF 6 atau 5 + Baterai 18650 2pcs
+- Masing-masing urunan 750K

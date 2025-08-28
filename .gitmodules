@@ -1,0 +1,9 @@
+[submodule "NPU/rknn_model_zoo"]
+	path = NPU/rknn_model_zoo
+	url = https://github.com/airockchip/rknn_model_zoo
+[submodule "ardupilot"]
+	path = ardupilot
+	url = https://github.com/ArduPilot/ardupilot
+[submodule "NPU/rknn-toolkit2"]
+	path = NPU/rknn-toolkit2
+	url = https://github.com/airockchip/rknn-toolkit2/
